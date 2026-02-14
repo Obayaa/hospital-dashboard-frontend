@@ -6,6 +6,7 @@ export default function AppRoutes(){
     return (
         <BrowserRouter>
             <Routes>
+                
                 <Route path="/login" element={<Login />} />
                 <Route path="/dashboard" element={<Dashboard />} />
             </Routes>
